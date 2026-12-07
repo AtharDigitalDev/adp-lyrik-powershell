@@ -1,0 +1,22 @@
+{
+  "variant": "windows-powershell",
+  "window_title": "Administrator: Windows PowerShell",
+  "wide_outro_start": 32.6,
+  "progress_banner": {
+    "start": 22.8,
+    "end": 28.4,
+    "title": "Test-Memory -Subject 'Kamu'",
+    "status": "Scanning memories... 0% found"
+  },
+  "lines": [
+    {"prefix_start": 0.65, "start": 0.90, "end": 3.00, "prefix_tokens": [["PS C:\\Amnesia> ", "prompt"], ["Write-Host ", "cmd"]], "tokens": [["\"Tak percaya ini\"", "str"]]},
+    {"prefix_start": 3.02, "start": 3.15, "end": 5.40, "prefix_tokens": [["  >> ", "param"]], "tokens": [["telah terjadi.", "out"]]},
+    {"prefix_start": 5.45, "start": 5.70, "end": 8.85, "prefix_tokens": [["PS C:\\Amnesia> ", "prompt"], ["Invoke-Scene ", "cmd"]], "tokens": [["\"Kau tersenyum mesra\"", "str"]]},
+    {"prefix_start": 8.90, "start": 9.10, "end": 11.95, "prefix_tokens": [["WARNING: ", "warn"]], "tokens": [["Dan genggam tangannya...", "warn"]]},
+    {"prefix_start": 12.00, "start": 12.25, "end": 16.50, "prefix_tokens": [["PS C:\\Amnesia> ", "prompt"], ["Get-Identity ", "cmd"]], "tokens": [["\"Siapakah dia yang bersamamu?\"", "str"]]},
+    {"prefix_start": 16.60, "start": 16.85, "end": 22.45, "prefix_tokens": [["PS C:\\Amnesia> ", "prompt"], ["Assert-Status ", "cmd"]], "tokens": [["\"Bukankah diriku masih kekasihmu?\"", "str"]]},
+    {"prefix_start": 22.60, "start": 22.85, "end": 28.25, "style": "err", "prefix_tokens": [["Write-Error : ", "err"]], "tokens": [["Apa kau amnesia, apa kau amnesia?", "err"]]},
+    {"prefix_start": 28.30, "start": 28.60, "end": 32.40, "prefix_tokens": [["PS C:\\Amnesia> ", "prompt"], ["Set-Mood ", "cmd"]], "tokens": [["\"Terus kerutkan kening & geleng kepala\"", "str"]]},
+    {"prefix_start": 32.45, "start": 32.55, "end": 33.10, "prefix_tokens": [["[OK] ", "ok"]], "tokens": [["Sesi selesai -- kode keluar 0.", "ok"]]}
+  ]
+}
